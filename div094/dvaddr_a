@@ -1,0 +1,4 @@
+[baudrate]
+br_rs232=9600
+[address]
+addr=94
